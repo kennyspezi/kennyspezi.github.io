@@ -55,27 +55,6 @@ images:
     https://raw.githubusercontent.com/kennyspezi/snitch-flight-computer/main/docs/pcb-back.png
   - >-
     https://raw.githubusercontent.com/kennyspezi/snitch-flight-computer/main/docs/boardspecs.png
-commits:
-  - sha: 22602f73c73b5bcc967d9d08a855a6ddecba95d4
-    message: "pcb v2 update: test points, stickers, labeling"
-    date: "2026-08-18T08:32:54Z"
-    url: >-
-      https://github.com/kennyspezi/snitch-flight-computer/commit/22602f73c73b5bcc967d9d08a855a6ddecba95d4
-  - sha: e8d210323816b5ce812b1dd7b43c6faf66169490
-    message: better pcb route (no test pads)
-    date: "2026-08-17T07:12:37Z"
-    url: >-
-      https://github.com/kennyspezi/snitch-flight-computer/commit/e8d210323816b5ce812b1dd7b43c6faf66169490
-  - sha: 20110ccf908ff0878d1a29b02e5511ea13e99d93
-    message: schematic update and pcb route v1
-    date: "2026-08-15T07:10:43Z"
-    url: >-
-      https://github.com/kennyspezi/snitch-flight-computer/commit/20110ccf908ff0878d1a29b02e5511ea13e99d93
-  - sha: 3e16b1131559caedb5a01f74130282334c49b972
-    message: "first commit: schematic and footprints for every part"
-    date: "2026-08-06T22:37:28Z"
-    url: >-
-      https://github.com/kennyspezi/snitch-flight-computer/commit/3e16b1131559caedb5a01f74130282334c49b972
 cardEmoji: 🛰️
 startDate: Summer 2026
 endDate: Current
