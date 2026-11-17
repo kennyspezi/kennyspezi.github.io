@@ -39,6 +39,7 @@
     ]
   },
   "repos": {
+    "kennyspezi/ece3340-pa2-circuit-solver": {},
     "kennyspezi/sensor-matrix-tile": {
       "title": "Sensor Matrix Tile",
       "subtitle": "Photodiode matrix with multiplexed readout to interface with MCU.",
